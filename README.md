@@ -2,10 +2,10 @@
   <img src="assets/banner.png" alt="Terra: say it or type it, and Terra does it on your PC. The illustration shows the Terra bar with a task and Terra's pointer clicking a calculator button." width="100%">
 </p>
 
-<h1 align="center">Terra</h1>
+<h1 align="center">Terra: AI computer-use agent for Windows</h1>
 
 <p align="center">
-  <strong>A voice and text computer-use agent for Windows</strong>
+  <strong>Control your PC with voice or text</strong>
 </p>
 
 <p align="center">
@@ -20,10 +20,11 @@
   <a href="#features">Features</a> ·
   <a href="#command-line">Command line</a> ·
   <a href="#safety-and-privacy">Safety and privacy</a> ·
-  <a href="#how-it-works">How it works</a>
+  <a href="#how-it-works">How it works</a> ·
+  <a href="#faq">FAQ</a>
 </p>
 
-Tell Terra what you want done, and it looks at your screen and operates the mouse and keyboard to do it. It runs through your existing [Codex](https://developers.openai.com/codex) sign-in, so no API key is needed.
+Terra is an open-source AI agent that automates your Windows desktop. Say or type what you want done in plain English, and it looks at your screen and operates the mouse and keyboard to do it, in the apps you already use. It is written in Python and runs through your existing [OpenAI Codex](https://developers.openai.com/codex) sign-in, so no API key is needed.
 
 > **Terra controls your real mouse and keyboard and sends screenshots of your desktop to OpenAI.** Read [Safety and privacy](#safety-and-privacy) before your first run.
 
@@ -188,6 +189,32 @@ Voice recordings go to `gpt-6.3-astra`, which turns them into tasks. It never re
 | A shortcut does nothing | Another program may be using it; the console lists any that are unavailable |
 | Terra stops straight away | The mouse may have moved; leave it still, or use `--ignore-user-mouse` on the command line |
 | The pointer still looks branded after a task | Move the mouse or press a key; it changes back at your next input |
+
+## FAQ
+
+### What is a computer-use agent?
+
+An AI program that operates a computer through its normal interface. Terra looks at screenshots, decides what to do next, and then clicks, drags, scrolls, and types like a person would, so apps need no special integration.
+
+### Can I control my PC by voice?
+
+Yes. Click the microphone on the Terra bar or press Ctrl+Alt+V, then say what you want done. You can also type every task.
+
+### Do I need an OpenAI API key?
+
+No. Terra uses the Codex sign-in already on your computer, and tasks count towards that account's usage limits.
+
+### Does Terra work on macOS or Linux?
+
+No. It relies on Windows features for screen capture, input, and the on-screen pointer.
+
+### Does it run offline?
+
+No. Terra itself runs on your computer, but the AI models run on OpenAI's servers. See [Safety and privacy](#safety-and-privacy) for what is sent.
+
+### How do I stop it?
+
+Move the mouse, press Ctrl+Alt+S, or say "stop" while the microphone is on.
 
 ## License
 

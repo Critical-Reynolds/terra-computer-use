@@ -1,0 +1,5 @@
+Pillow>=11
+mss>=10
+numpy>=1.26
+# Optional fast capture backend; mss is used if dxcam is unavailable.
+dxcam>=0.0.5

@@ -1,0 +1,5 @@
+# Run output, including real desktop screenshots
+runs/
+__pycache__/
+# Local copies of replaced files
+*.old
